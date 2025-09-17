@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "34F16D16-58FD-4B76-B2CC-5D86271C62AE"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "348BBA3E-D5B1-406F-90C3-731E2BB0E46A"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "WeatherCheck/View/ForecastCell.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "35"
+            endingLineNumber = "35"
+            landmarkName = "configureCell(forecastData:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "348BBA3E-D5B1-406F-90C3-731E2BB0E46A - 9957d17efe47d8b2"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "WeatherCheck.ForecastCell.configureCell(forecastData: WeatherCheck.DailyForecast) -&gt; ()"
+                  moduleName = "WeatherCheck"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/srisshar/Documents/Srishti/WeatherCheck/WeatherCheck/View/ForecastCell.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "36"
+                  endingLineNumber = "36"
+                  offsetFromSymbolStart = "1384">
+               </Location>
+               <Location
+                  uuid = "348BBA3E-D5B1-406F-90C3-731E2BB0E46A - 9957d17efe47d8cd"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "WeatherCheck.ForecastCell.configureCell(forecastData: WeatherCheck.DailyForecast) -&gt; ()"
+                  moduleName = "WeatherCheck"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/srisshar/Documents/Srishti/WeatherCheck/WeatherCheck/View/ForecastCell.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "35"
+                  endingLineNumber = "35"
+                  offsetFromSymbolStart = "1424">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "CF808334-8801-43CA-9883-C2C8C2C1D2CB"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "WeatherCheck/View/ForecastCell.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "30"
+            endingLineNumber = "30"
+            landmarkName = "configureCell(forecastData:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "CF808334-8801-43CA-9883-C2C8C2C1D2CB - 9957d17efe47d868"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "WeatherCheck.ForecastCell.configureCell(forecastData: WeatherCheck.DailyForecast) -&gt; ()"
+                  moduleName = "WeatherCheck"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/srisshar/Documents/Srishti/WeatherCheck/WeatherCheck/View/ForecastCell.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "30"
+                  endingLineNumber = "30"
+                  offsetFromSymbolStart = "492">
+               </Location>
+               <Location
+                  uuid = "CF808334-8801-43CA-9883-C2C8C2C1D2CB - 9957d17efe47d868"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "WeatherCheck.ForecastCell.configureCell(forecastData: WeatherCheck.DailyForecast) -&gt; ()"
+                  moduleName = "WeatherCheck"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/srisshar/Documents/Srishti/WeatherCheck/WeatherCheck/View/ForecastCell.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "30"
+                  endingLineNumber = "30"
+                  offsetFromSymbolStart = "512">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "210C5C4F-C7DA-4AE2-B396-DA505FAD0E20"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "WeatherCheck/View/ForecastCell.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "47"
+            endingLineNumber = "47"
+            landmarkName = "configureHeading()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "210C5C4F-C7DA-4AE2-B396-DA505FAD0E20 - 1d2af7a296407f12"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "WeatherCheck.ForecastCell.configureHeading() -&gt; ()"
+                  moduleName = "WeatherCheck"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/srisshar/Documents/Srishti/WeatherCheck/WeatherCheck/View/ForecastCell.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "46"
+                  endingLineNumber = "46"
+                  offsetFromSymbolStart = "628">
+               </Location>
+               <Location
+                  uuid = "210C5C4F-C7DA-4AE2-B396-DA505FAD0E20 - 1d2af7a296407f33"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "WeatherCheck.ForecastCell.configureHeading() -&gt; ()"
+                  moduleName = "WeatherCheck"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/srisshar/Documents/Srishti/WeatherCheck/WeatherCheck/View/ForecastCell.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "47"
+                  endingLineNumber = "47"
+                  offsetFromSymbolStart = "880">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "90C3F005-605C-473A-AB45-C265C609C695"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "WeatherCheck/Extension/WeatherDescription .swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "33"
+            endingLineNumber = "33"
+            landmarkName = "getWeatherDescription(weatherCode:isDay:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "DA19F92E-3A0F-419D-B0A0-596BA221467E"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "WeatherCheck/RecipeCheck.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "33"
+            endingLineNumber = "33"
+            landmarkName = "getRecipe()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "DA19F92E-3A0F-419D-B0A0-596BA221467E - e5d5a3c1698da71a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Sendable (Swift.Optional&lt;Foundation.Data&gt;, Swift.Optional&lt;__C.NSURLResponse&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in WeatherCheck.RecipeCheck.getRecipe() -&gt; ()"
+                  moduleName = "WeatherCheck"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/srisshar/Documents/Srishti/WeatherCheck/WeatherCheck/RecipeCheck.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "32"
+                  endingLineNumber = "32"
+                  offsetFromSymbolStart = "512">
+               </Location>
+               <Location
+                  uuid = "DA19F92E-3A0F-419D-B0A0-596BA221467E - e5d5a3c1698da77d"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Sendable (Swift.Optional&lt;Foundation.Data&gt;, Swift.Optional&lt;__C.NSURLResponse&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in WeatherCheck.RecipeCheck.getRecipe() -&gt; ()"
+                  moduleName = "WeatherCheck"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/srisshar/Documents/Srishti/WeatherCheck/WeatherCheck/RecipeCheck.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "33"
+                  endingLineNumber = "33"
+                  offsetFromSymbolStart = "888">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
